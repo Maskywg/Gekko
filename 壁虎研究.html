@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>台灣壁虎南北大不同？解密「會叫」與「不會叫」的迷思</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 40px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    }
+.chart-container {
+    position: relative;
+    margin: 3em auto;
+    max-width: 700px;
+    min-height: 200px;
+    max-height: 400px;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    aspect-ratio: 7/5;}
+h5 {
+    font-size: 16px;
+    }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "PingFang TC", "Microsoft JhengHei", "WenQuanYi Micro Hei", sans-serif;
+    line-height: 1.8;
+    font-size: 16px;
+    color: #333;
+    background-color: #fdfdfd;
+    margin: 0 24px 0 24px;
+    padding: 0;
+    max-width: None;
+    }
+h1, h2, h3, h4 {
+    font-family: "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", sans-serif;
+    line-height: 1.4;
+    color: #1a1a1a;
+    margin-top: 24px;
+    margin-bottom: 20px;
+    scroll-margin-top: 20px;
+    font-size: 28px;
+    }
+h1 {
+    font-size: 28px;
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5em;
+    margin-top: 24px;
+    margin-bottom: 20px;
+    }
+h2 {
+    font-size: 22px;
+    border-left: 5px solid #007acc;
+    padding-left: 15px;
+    }
+h3 {
+    font-size: 20px;
+    }
+h4 {
+    font-size: 18px;
+    color: #555;
+    }
+p {
+    margin-bottom: 1.2em;
+    text-align: justify;
+    }
+a {
+    color: #007acc;
+    text-decoration: none;
+    border-bottom: 1px dotted #007acc;
+    }
+a:hover {
+    color: #0056b3;
+    border-bottom: 1px solid #0056b3;
+    }
+blockquote {
+    border-left: 4px solid #ccc;
+    margin: 1.5em 0;
+    padding: 0.5em 1.5em;
+    color: #666;
+    background-color: #f9f9f9;
+    }
+blockquote p {
+    margin-bottom: 0;
+    }
+figure {
+    margin: 2em 0;
+    text-align: center;
+    }
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    overflow: hidden;
+    max-height: 280px;
+    margin: 1em auto;
+    }
+figcaption {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 0.8em;
+    font-style: italic;
+    }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2em 0;
+    font-size: 0.95em;
+    }
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    }
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    }
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+    }
+.toc {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    padding: 15px 25px;
+    margin: 2em 0;
+    border-radius: 8px;
+    }
+.toc h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    }
+.toc ol {
+    padding-left: 20px;
+    }
+.toc ol li {
+    margin-bottom: 8px;
+    }
+.key-points {
+    background-color: #eef7ff;
+    border: 1px solid #bce8f1;
+    padding: 20px;
+    margin: 2em 0;
+    border-radius: 8px;
+    }
+.key-points h4 {
+    margin-top: 0;
+    color: #31708f;
+    }
+.id-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 1.5em;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+.id-card h4 {
+    margin-top: 0;
+    color: #007acc;
+    }
+        .chart-container canvas {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: contain;
+}
+
+@media only screen and (max-device-width: 768px) {
+            body {
+                padding: 0;
+                margin: 0;
+                font-family: PingFang SC;
+                font-size: 15px;
+                line-height: 1.5;
+            }
+
+            .container {
+                padding: 0;
+                margin: 16px 20px 30px;
+                box-shadow: none;
+            }
+
+            h1,
+            h2,
+            h3,
+            h4 {
+                font-family: PingFang SC;
+            }
+
+            h1 {
+                font-size: 1.87em;
+                line-height: 1.6;
+                margin-bottom: 0.5em;
+                text-align: center;
+            }
+
+            h2 {
+                font-size: 1.6em;
+                font-weight: 600;
+                margin-top: 1.3em;
+                margin-bottom: 0.8em;
+                border-bottom: 1px solid #eee;
+                padding-bottom: 0.5em;
+            }
+
+            h3 {
+                font-size: 1.2em;
+                font-weight: 600;
+                margin-top: 1em;
+                margin-bottom: 0.6em;
+            }
+
+            h4 {
+                font-size: 1.1em;
+                font-weight: 500;
+                margin-top: 1em;
+                margin-bottom: 0.5em;
+                font-style: normal;
+            }
+
+            h5 {
+                font-size: 1em;
+                font-weight: 500;
+                margin-bottom: 1.2em;
+            }
+
+            ul,
+            ol {
+                font-size: 1em; /* Equivalent to 17.6px if base is 16px */
+                font-weight: 400;
+                margin-bottom: 1.2em;
+                line-height: 1.8;
+            }
+
+            p {
+                font-size: 1em;
+                line-height: 1.8; /* Equivalent to 17.6px if base is 16px */
+                font-weight: 400;
+                margin-top: 0.8em;
+                margin-bottom: 0.8em;
+            }
+
+            blockquote {
+                padding: 1em 1.2em;
+
+            p {
+                margin: 0;
+            }
+        }
+
+        figcaption {
+            margin-top: 0.5em;
+            font-size: 0.8em; /* Equivalent to 17.6px if base is 16px */
+            font-weight: 400;
+            text-align: center;
+            font-style: normal;
+            color: #7F8896;
+        }
+
+        img {
+            display: block;
+            overflow: hidden;
+            max-width: 100%;
+            max-height: 335px;
+            margin: 1em auto;
+            border-radius: 8px;
+        }
+        }</style>
+</head>
+<body>
+<div class="container">
+<h1 id="section-main-title">台灣壁虎南北大不同？解密「會叫」與「不會叫」的迷思，完整圖鑑帶你認識牆上鄰居</h1>
+<nav aria-labelledby="toc-heading" class="toc">
+<h3 id="section-toc-heading">本文導覽</h3>
+<ol>
+<li><a href="#section-part1">第一部分：南北壁虎大對決：解密「會叫」與「不會叫」的真相</a>
+<ol>
+<li><a href="#section-part1-1">主角登場：揭開謎底的兩種壁虎</a></li>
+<li><a href="#section-part1-2">關鍵差異比較：從叫聲到外觀的全面剖析</a></li>
+<li><a href="#section-part1-3">分佈成因分析：為何形成南北格局？</a></li>
+<li><a href="#section-part1-4">現況與變遷：正在模糊的地理界線</a></li>
+</ol>
+</li>
+<li><a href="#section-part2">第二部分：不只南北之分：一窺台灣壁虎的多元家族</a>
+<ol>
+<li><a href="#section-part2-1">總覽介紹：壁虎之島的多樣性</a></li>
+<li><a href="#section-part2-2">常見的第三者：鉛山壁虎</a></li>
+<li><a href="#section-part2-3">台灣特有種與島嶼專家</a></li>
+<li><a href="#section-part2-4">其他特色成員簡介</a></li>
+</ol>
+</li>
+<li><a href="#section-part3">第三部分：我家牆上的是誰？台灣常見壁虎快速辨識指南</a>
+<ol>
+<li><a href="#section-part3-1">辨識心法：超越顏色的觀察之道</a></li>
+<li><a href="#section-part3-2">重點物種辨識卡</a></li>
+</ol>
+</li>
+<li><a href="#section-conclusion">結論：從南北差異到生態共融，感謝益蟲好鄰居</a></li>
+</ol>
+</nav>
+<section>
+<h2 id="section-1">引言：打破迷思，重新認識你的牆上鄰居</h2>
+<p>在台灣，一個廣為流傳的有趣觀察是：「南部的壁虎會叫，北部的壁虎不會叫。」許多人甚至能言之鑿鑿地指出，這條無形的「聲音分界線」大約落在濁水溪或大安溪一帶。這個現象不僅是茶餘飯後的話題，更引發了無數人的好奇心：難道是同一種生物，到了不同地方就改變了習性？抑或是南北的「風水」不同，造就了壁虎鳴叫與否的差異？</p>
+<p>本文旨在深入探討這個有趣的民間觀察，揭示其背後蘊含的科學真相。事實上，這並非單純的地理差異或習性改變，而是由兩種<strong>完全不同</strong>的壁虎物種所主導的生態分佈格局。牠們的外觀、習性乃至對環境的適應能力都有著顯著的不同，共同譜寫了這段「南腔北調」的生態故事。</p>
+<p>透過本篇文章，我們將帶領讀者：</p>
+<ol>
+<li><strong>揭開謎底</strong>：正式介紹造成南北叫聲差異的兩位主角，並深入比較牠們的關鍵特徵。</li>
+<li><strong>分析成因</strong>：從氣候適應性與地理分佈的角度，探討為何會形成如此涇渭分明的傳統格局。</li>
+<li><strong>擴展視野</strong>：將目光從這兩種常見壁虎擴展至全台灣，一窺島上超過十種壁虎的多元家族，包括遍佈全台的低調房客與珍貴的特有種。</li>
+<li><strong>提供指南</strong>：彙整出一份實用的快速辨識指南，幫助您下次在牆角、窗邊與這些「鄰居」相遇時，能自信地辨認出牠們的身份。</li>
+</ol>
+<p>準備好了嗎？讓我們一同撥開迷思的霧靄，重新認識這些與我們共享生活空間，卻又充滿秘密的「飛簷走壁」大師。</p>
+</section>
+<section>
+<h2 id="section-part1">第一部分：南北壁虎大對決：解密「會叫」與「不會叫」的真相</h2>
+<p>長久以來，「南叫北不叫」的說法為台灣的壁虎生態增添了一層神秘色彩。要解開這個謎團，我們必須先請出兩位主角。牠們雖然都屬於蜥虎屬（<em>Hemidactylus</em>），卻是截然不同的物種，正是牠們各自的習性與分佈，構成了這個有趣的現象。</p>
+<h3 id="section-part1-1">主角登場：揭開謎底的兩種壁虎</h3>
+<p>造成南北差異的關鍵，並非單一物種的行為變異，而是兩種壁虎在台灣島上劃地盤的結果。牠們分別是：</p>
+<ul>
+<li><strong>南部代表（會叫）</strong>：<strong>疣尾蝎虎</strong> (學名：<em>Hemidactylus frenatus</em>)。牠是台灣最常見的壁虎之一，又被稱為疣尾蜥虎或直接簡稱蝎虎。牠們的叫聲響亮而清晰，是許多中南部居民夏夜裡熟悉的背景音。</li>
+<li><strong>北部代表（不會叫）</strong>：<strong>無疣蝎虎</strong> (學名：<em>Hemidactylus bowringii</em>)。牠的另一個常用名稱是無疣蜥虎，或根據其學名直譯為原尾蜥虎。與前者相比，牠們的叫聲極其微弱或幾乎沒有，因此給人「安靜」、「不會叫」的印象。</li>
+</ul>
+<p>因此，謎底揭曉：您在台灣聽到的壁虎叫聲，絕大多數都來自「疣尾蝎虎」；而在傳統北部地區遇到的安靜壁虎，則很可能是「無疣蝎虎」。這兩種壁虎不僅在叫聲上有天壤之別，在外觀和習性上也有諸多可供區分的特徵。</p>
+<h3 id="section-part1-2">關鍵差異比較：從叫聲到外觀的全面剖析</h3>
+<p>為了讓讀者能更清晰地分辨這兩位「最熟悉的陌生鄰居」，我們將從叫聲、外觀特徵、趾部結構到分佈範圍進行全面的比較。這些特徵是辨識牠們身份的核心關鍵。</p>
+<figure>
+<figcaption>疣尾蝎虎（Hemidactylus frenatus）是台灣中南部最常見的居家壁虎，以其響亮的叫聲聞名</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>比較項目</th>
+<th>南部代表：疣尾蝎虎 (<em>H. frenatus</em>)</th>
+<th>北部代表：無疣蝎虎 (<em>H. bowringii</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>俗名</strong></td>
+<td>疣尾蜥虎、蝎虎、橫斑蜥虎</td>
+<td>無疣蜥虎、原尾蜥虎、縱斑蜥虎、鹽蛇</td>
+</tr>
+<tr>
+<td><strong>叫聲</strong></td>
+<td><strong>非常明顯</strong>，會發出響亮的「嘖、嘖、嘖」單音節叫聲，尤其在夜晚。</td>
+<td><strong>極不明顯</strong>，幾乎聽不見，常被誤認為「啞巴」或不會叫。</td>
+</tr>
+<tr>
+<td><strong>尾部特徵</strong></td>
+<td>尾巴基部每隔一段距離就有<strong>環狀排列的櫛刺狀大型疣鱗</strong>，觸感粗糙，是其「疣尾」名稱的由來。（<a href="http://www.treevalley.org/ecology_park_eco_details.php?arg=W2ZmGP3nE0X0w%2BPKdF0" target="_blank">樹谷園區資料</a>）</td>
+<td>尾部相對平滑，<strong>不具有大型的疣鱗</strong>，整體呈圓筒形，末端漸細。（<a href="https://www.7stareco.org.tw/4road/5678/showdetail.asp?id=R002" target="_blank">七星生態保育基金會資料</a>）</td>
+</tr>
+<tr>
+<td><strong>背部鱗片</strong></td>
+<td>除了細小的粒鱗外，還夾雜著許多較大型的<strong>疣鱗</strong>，使背部也帶有粗糙感。</td>
+<td>背部主要由細小的粒鱗構成，無大型疣鱗，整體較為平滑。</td>
+</tr>
+<tr>
+<td><strong>趾部結構</strong></td>
+<td>四肢指（趾）下皮瓣為<strong>雙列</strong>，第一指（最內側的指頭）<strong>有爪</strong>。</td>
+<td>四肢指（趾）下皮瓣亦為<strong>雙列</strong>，但第一指<strong>有爪</strong>。（註：兩者趾部結構相似，非主要分辨特徵）</td>
+</tr>
+<tr>
+<td><strong>體型與體色</strong></td>
+<td>體長可達7.5至15公分，體色多變，常為灰褐色，會隨環境改變深淺。（<a href="https://zh.wikipedia.org/zh-hant/%E7%96%A3%E5%B0%BE%E8%9C%A5%E8%99%8E" target="_blank">維基百科</a>）</td>
+<td>體長最大約12公分，體色為灰色或淺褐色，背部常有不規則深色雜斑，體側自眼後到尾部可能有一條斷續的黑線。（<a href="https://zh.wikipedia.org/zh-hant/%E5%8E%9F%E5%B0%BE%E8%9C%A5%E8%99%8E" target="_blank">維基百科</a>）</td>
+</tr>
+<tr>
+<td><strong>卵的特性</strong></td>
+<td>一次產下兩枚卵，卵殼<strong>不相連</strong>。</td>
+<td>一次產下兩枚卵，卵殼同樣<strong>不相連</strong>。</td>
+</tr>
+</tbody>
+</table>
+<div class="key-points">
+<h4>關鍵要點總結</h4>
+<p>簡單來說，最快速可靠的區分方式就是「<strong>聽聲音，看尾巴</strong>」。如果您家裡的壁虎會大聲鳴叫，而且您有機會近距離觀察到牠尾巴上一節一節的突起，那幾乎可以肯定是「疣尾蝎虎」。反之，如果牠總是悄無聲息，尾巴看起來也相當平滑，那麼牠就是「無疣蝎虎」。</p>
+</div>
+<h3 id="section-part1-3">分佈成因分析：為何形成南北格局？</h3>
+<p>了解了兩種壁虎的差異後，下一個問題便是：為什麼牠們會形成如此有趣的南北分佈格局？這背後主要涉及兩個層面的因素：氣候適應性與地理屏障。</p>
+<h4>氣候適應性：溫度偏好的差異</h4>
+<p>物種的分佈範圍往往與其對環境，特別是溫度的耐受性密切相關。台灣地處亞熱帶與熱帶交界，南北氣候存在顯著差異，這為兩種蜥虎提供了天然的篩選機制。</p>
+<ul>
+<li><strong>疣尾蝎虎</strong>：作為一種廣泛分佈於全球熱帶與亞熱帶地區的物種，牠們對高溫環境有著極佳的適應能力。台灣中南部地區氣候溫暖濕潤，年均溫較高，正符合牠們的生存需求。因此，牠們在南部地區成為了絕對的優勢物種。（<a href="https://zh.wikipedia.org/zh-cn/%E7%96%A3%E5%B0%BE%E8%9C%A5%E8%99%8E" target="_blank">資料來源：維基百科</a>）</li>
+<li><strong>無疣蝎虎</strong>：相較之下，無疣蝎虎的分佈更偏向南亞熱帶地區。有資料指出，牠們可能比較「怕熱不怕冷」，對於冬季的低溫有較好的耐受力，但不太適應熱帶的持續高溫。（<a href="https://www.facebook.com/masterwugua/posts/1953506558261571/?locale=zh_CN" target="_blank">資料來源：網路社群討論</a>）這使得牠們在氣候相對溫和、冬季較為明顯的台灣中北部地區找到了理想的棲息地。</li>
+</ul>
+<h4>地理界線：河流的象徵意義</h4>
+<p>民間傳說中提到的「濁水溪」或「大安溪」作為分界，並非空穴來風。這些大型河流在歷史上確實可能對陸生小型動物的擴散構成了一定的地理阻礙。更重要的是，它們往往也標誌著台灣氣候與生態區的過渡帶。例如，濁水溪常被視為台灣南北氣候、農業與文化的一條分界線。因此，將其視為兩種壁虎勢力範圍的交界處，是對其生態分佈格局一個相當精準的宏觀描述。</p>
+<h3 id="section-part1-4">現況與變遷：正在模糊的地理界線</h3>
+<p>然而，必須強調的是，這種傳統的南北格局並非一成不變。在現代社會，隨著交通網絡的日益便利和人類活動的頻繁，物種的地理分佈界線正變得越來越模糊。</p>
+<blockquote>
+<p>「現在隨著交通便利，也有些物種在不經意的情況下被帶往北部，所以現在濁水溪以北應該也有會叫的壁虎...」—— <a href="https://kmweb.moa.gov.tw/knowledge_view.php?id=4077" target="_blank">農業知識入口網 (2011)</a></p>
+</blockquote>
+<p>這段十多年前的引述如今已成為現實。疣尾蝎虎作為一種適應力極強的「都市性物種」，其擴散能力不容小覷。牠們很容易藉由貨物運輸、車輛夾帶等方式，從南部向北擴散。近年來，在台灣北部地區，如台北、新北等地，已有越來越多零星發現「會叫的」疣尾蝎虎的紀錄。（<a href="https://pedia.cloud.edu.tw/Entry/Detail/?title=%E7%96%A3%E5%B0%BE%E8%9D%8E%E8%99%8E&amp;search=%E5%B0%BE" target="_blank">教育百科資料</a>）</p>
+<p>與此同時，無疣蝎虎的分佈範圍似乎也在向南延伸。這種雙向的擴散，意味著未來在台灣的任何一個角落，我們都有可能同時遇到這兩種壁虎。傳統的「南叫北不叫」格局，正在逐漸轉變為「南主叫、北主靜，但處處皆有可能」的混合新局面。這也為我們觀察物種競爭與生態演化，提供了一個生動的在地案例。</p>
+</section>
+<section>
+<h2 id="section-part2">第二部分：不只南北之分：一窺台灣壁虎的多元家族</h2>
+<p>在解開了南北壁虎之謎後，我們或許會以為對台灣的壁虎已經有了全面的了解。然而，疣尾蝎虎與無疣蝎虎僅僅是這個龐大家族中最常與人類接觸的兩位成員。台灣這座島嶼，實際上是個名副其實的「壁虎樂園」，擁有遠超想像的物種多樣性。</p>
+<h3 id="section-part2-1">總覽介紹：壁虎之島的多樣性</h3>
+<p>根據學術記錄，台灣本島及離島地區共棲息著超過13種壁虎，牠們分屬於不同的「屬」，包括壁虎屬（<em>Gekko</em>）、蝎虎屬（<em>Hemidactylus</em>）、半葉趾虎屬（<em>Hemiphyllodactylus</em>）、鱗趾虎屬（<em>Lepidodactylus</em>）和截趾虎屬（<em>Gehyra</em>）等。（<a href="https://twsf.ntsec.gov.tw/activity/race-1/40/mschool/13h/13.htm" target="_blank">台灣學校網界博覽會資料</a>）</p>
+<p>一個有趣的知識點是，高雄市堪稱全台的「壁虎之都」。光是在高雄，就能觀察到多達10種不同的壁虎，這也從側面印證了南台灣溫暖氣候所孕育的豐富生態。（<a href="https://www.facebook.com/photo.php?fbid=2368728866629837&amp;id=556055591230516&amp;set=a.556843211151754" target="_blank">Home Run Taiwan 報導</a>）</p>
+<p>接下來，讓我們認識幾位除了南北雙雄之外，同樣生活在我們周遭，或是在特定區域獨領風騷的壁虎家族成員。</p>
+<h3 id="section-part2-2">常見的第三者：鉛山壁虎</h3>
+<p>如果說疣尾蝎虎和無疣蝎虎是居家壁虎界的兩大巨頭，那麼<strong>鉛山壁虎</strong>（學名：<em>Gekko hokouensis</em>）無疑是最低調的「第三勢力」。牠是台灣地區最常見的守宮之一，廣泛分佈於全島海拔1000公尺以下的低海拔地區，無論南北，都有牠的蹤跡。（<a href="https://taieol.tw/pages/72379/articles" target="_blank">臺灣生命大百科</a>）</p>
+<p>鉛山壁虎與前兩者最大的不同在於牠屬於「壁虎屬」（<em>Gekko</em>），而非「蝎虎屬」（<em>Hemidactylus</em>）。牠們的辨識特徵相當明顯：</p>
+<ul>
+<li><strong>背部花紋</strong>：體背主要為褐色或深褐色，最顯著的特徵是從頸部到尾部，背部中央有一系列由暗褐色與淺褐色構成的<strong>規則分布斑塊</strong>，常呈現「W」形或菱形，非常獨特。（<a href="https://www.spnp.gov.tw/News_Content_table.aspx?n=14570&amp;s=240349" target="_blank">雪霸國家公園資料</a>）</li>
+<li><strong>體型與鱗片</strong>：全長最大不超過13公分，背部細小的粒鱗間同樣夾雜著大型的疣鱗。</li>
+<li><strong>習性</strong>：同樣是夜行性，以昆蟲及其他小型無脊椎動物為食，常見於郊區房舍或樹林中。</li>
+</ul>
+<p>下次當你在家中牆上看到一隻背後有著漂亮幾何花紋的壁虎時，牠很可能就是這位遍佈全台的低調房客——鉛山壁虎。</p>
+<figure>
+<figcaption>鉛山壁虎（Gekko hokouensis）以其背部獨特的深淺交錯斑塊為特徵，是全台低海拔地區常見的物種</figcaption>
+</figure>
+<h3 id="section-part2-3">台灣特有種與島嶼專家</h3>
+<p>台灣的離島如同遺世獨立的生態實驗室，孕育了許多獨一無二的物種。在壁虎家族中，就有幾位僅能在特定島嶼上才能見到的「島主」，牠們是台灣最珍貴的生態資產。</p>
+<ul>
+<li><strong>龜山壁虎 (<em>Gekko guishanicus</em>)</strong>：於2016年才被正式發表的新物種，是<strong>台灣特有種</strong>。牠們過去常被誤認為鉛山壁虎，但研究發現其形態與基因皆有顯著差異。其主要分佈於宜蘭縣的龜山島，近年在台灣東北部亦有發現紀錄。牠們的背部有約6道深色窄橫斑，與鉛山壁虎的W形斑塊不同。（<a href="https://zh.wikipedia.org/zh-hant/%E9%BE%9C%E5%B1%B1%E5%A3%81%E8%99%8E" target="_blank">維基百科</a>）</li>
+<li><strong>菊池氏壁虎 (<em>Gekko kikuchii</em>)</strong>：同樣是<strong>台灣特有種</strong>，又名蘭嶼壁虎或菊池氏守宮。牠們是名副其實的「蘭嶼島主」，目前僅分佈於蘭嶼。體型較大，平均體長約10公分，最大可達20公分，背部有成對的深色斑點。（<a href="https://pedia.cloud.edu.tw/Entry/Detail/?title=%E8%8F%8A%E6%B1%A0%E6%B0%8F%E5%A3%81%E8%99%8E&amp;search=%E6%B1%A0" target="_blank">教育百科</a>）</li>
+<li><strong>雅美鱗趾虎 (<em>Lepidodactylus yami</em>)</strong>：另一位蘭嶼限定的<strong>台灣特有種</strong>，屬於鱗趾虎屬。牠們是珍稀的保育類物種，體型小巧，棲息於林投樹、檳榔樹的葉基或樹皮縫隙中，是蘭嶼獨特生態系的代表之一。（<a href="https://zh.wikipedia.org/zh-hant/%E9%9B%85%E7%BE%8E%E9%B3%9E%E8%B6%BE%E8%99%8E" target="_blank">維基百科</a>）</li>
+</ul>
+<h3 id="section-part2-4">其他特色成員簡介</h3>
+<p>除了上述幾種，台灣壁虎家族還有許多各具特色的成員，牠們或因特殊習性，或因獨特外觀而值得我們認識。</p>
+<ul>
+<li><strong>史丹吉氏蝎虎 (<em>Hemidactylus stejnegeri</em>)</strong>：又名台灣蜥虎，分佈於全台低海拔地區，但較不普遍。最特別的是牠的尾巴兩側鱗片特化，呈現<strong>鋸齒狀</strong>。此外，牠們已被證實可行「孤雌生殖」，也就是雌性不需要與雄性交配即可產下後代，因此野外雄性個體極為罕見。（<a href="https://pedia.cloud.edu.tw/Entry/Detail/?title=%E5%8F%B2%E4%B8%B9%E5%90%89%E6%B0%8F%E8%9D%8E%E8%99%8E&amp;search=%E4%B8%B9" target="_blank">教育百科</a>）</li>
+<li><strong>鱗趾虎 (<em>Lepidodactylus lugubris</em>)</strong>：廣泛分佈於台灣南部、東部低海拔地區及離島。牠們同樣以<strong>孤雌生殖</strong>聞名，整個族群幾乎都是雌性。牠們的尾巴底面扁平，邊緣鱗片特化為細刺狀。</li>
+<li><strong>截趾虎 (<em>Gehyra mutilata</em>)</strong>：又名裂足蝎虎，分佈於全台低海拔地區，但紀錄零星。牠的腳趾第一趾不具爪，且尾巴基部看起來較為腫胖，是其辨識特徵。（<a href="https://taieol.tw/pages/72390/articles" target="_blank">臺灣生命大百科</a>）</li>
+</ul>
+<figure>
+<figcaption>半葉趾虎（Hemiphyllodactylus typus）是體型小巧的壁虎，全長通常不超過8公分，常見於南部與東部地區</figcaption>
+</figure>
+</section>
+<section>
+<h2 id="section-part3">第三部分：我家牆上的是誰？台灣常見壁虎快速辨識指南</h2>
+<p>認識了這麼多壁虎家族的成員後，您可能更想知道：下一次，當我看到牆上的那位「鄰居」時，該如何快速辨認出牠的身份？本章節將為您提供一套實用的辨識心法與圖文指南，將理論知識轉化為應用技能。</p>
+<h3 id="section-part3-1">辨識心法：超越顏色的觀察之道</h3>
+<p>在開始辨識之前，有一個重要的觀念必須建立：<strong>不要過度依賴體色</strong>。壁虎是變色大師，牠們的體色會隨著環境的光線、背景材質甚至自身情緒而產生深淺變化。因此，顏色是一個非常不穩定的辨識依據。我們應該將觀察重點放在那些不會輕易改變的「硬體特徵」上。</p>
+<p>成功的辨識，需要綜合以下幾點進行判斷：</p>
+<ol>
+<li><strong>聽其聲</strong>：是否有響亮、清晰的叫聲？這是區分疣尾蝎虎與其他壁虎最直接的第一步。</li>
+<li><strong>觀其尾</strong>：尾巴是平滑的，還是一節一節有突起？兩側是否有鋸齒狀？這是區分不同蝎虎的關鍵。</li>
+<li><strong>察其背</strong>：背部是否有獨特且規則的斑紋？例如鉛山壁虎的W形斑塊。</li>
+<li><strong>辨其形</strong>：體型是細長還是粗壯？尾巴基部是否特別腫胖？</li>
+</ol>
+<p>透過這套「聽、觀、察、辨」的流程，您將能更準確地為家中的壁虎進行身份鑑定。</p>
+<div class="chart-container" id="canvas-parent-1">
+<canvas id="geckoIdChart"></canvas>
+</div>
+<figcaption>台灣三種最常見居家壁虎關鍵特徵比較圖</figcaption>
+<h3 id="section-part3-2">重點物種辨識卡</h3>
+<p>以下我們針對幾種最常見或特徵最鮮明的壁虎，製作了快速辨識卡，幫助您快速上手。</p>
+<div class="id-card">
+<h4>【會叫的鄰居】疣尾蝎虎 (<em>Hemidactylus frenatus</em>)</h4>
+<ul>
+<li><strong>關鍵線索 ① (聽覺)：</strong> 會發出響亮、重複的「嘖、嘖」叫聲，是唯一會在室內大聲鳴叫的常見壁虎。</li>
+<li><strong>關鍵線索 ② (視覺)：</strong> 尾巴上有明顯的<strong>環狀突起疣鱗</strong>，像一圈圈的小刺，是名稱由來。</li>
+<li><strong>常見地點：</strong> 傳統上以中南部、東部及離島的房舍內外為主，但正逐漸向北部擴散。</li>
+</ul>
+</div>
+<div class="id-card">
+<h4>【安靜的房客】無疣蝎虎 (<em>Hemidactylus bowringii</em>)</h4>
+<ul>
+<li><strong>關鍵線索 ① (聽覺)：</strong> 幾乎<strong>安靜無聲</strong>，叫聲極不明顯。</li>
+<li><strong>關鍵線索 ② (視覺)：</strong> 尾巴表面相對<strong>平滑</strong>，沒有大型的環狀疣鱗。</li>
+<li><strong>常見地點：</strong> 傳統上以中北部低海拔地區的房舍或樹林為主。</li>
+</ul>
+</div>
+<div class="id-card">
+<h4>【背有圖騰的藝術家】鉛山壁虎 (<em>Gekko hokouensis</em>)</h4>
+<ul>
+<li><strong>關鍵線索 ① (視覺)：</strong> 背部中央有非常獨特的<strong>「W」形或菱形深淺交錯斑塊</strong>，從頸部延伸至尾部。</li>
+<li><strong>關鍵線索 ② (聽覺)：</strong> 不會發出響亮叫聲。</li>
+<li><strong>常見地點：</strong> 全台低海拔地區，不論南北，是分佈最廣的居家壁虎之一，常見於郊區房舍或樹林。</li>
+</ul>
+</div>
+<div class="id-card">
+<h4>【帶鋸子的獨行俠】史丹吉氏蝎虎 (<em>Hemidactylus stejnegeri</em>)</h4>
+<ul>
+<li><strong>關鍵線索 ① (視覺)：</strong> 尾巴兩側有明顯的<strong>鋸齒狀特化鱗片</strong>，是獨一無二的特徵。</li>
+<li><strong>關鍵線索 ② (習性)：</strong> 可行<strong>孤雌生殖</strong>，野外幾乎見不到雄性。</li>
+<li><strong>常見地點：</strong> 分佈較不普遍，但全台低海拔地區皆有零星紀錄，如南投、嘉義、花蓮等地。</li>
+</ul>
+</div>
+</section>
+<section>
+<h2 id="section-conclusion">結論：從南北差異到生態共融，感謝益蟲好鄰居</h2>
+<p>回到我們最初的問題：「台灣壁虎為何南叫北不叫？」經過層層剖析，我們現在可以自信地給出答案：這並非單一物種的南北習性差異，而是由「會叫的」<strong>疣尾蝎虎</strong>與「安靜的」<strong>無疣蝎虎</strong>這兩種不同物種，因對氣候的適應性不同而形成的傳統生態分佈格局。</p>
+<p>然而，這個故事並未就此結束。我們也看到，在現代化社會的影響下，頻繁的人類活動與便捷的交通正在打破這道無形的牆。物種的擴散與交流日益頻繁，這既是生態演化的動態展現，也提醒我們需要持續關注原生種與外來種（或強勢擴散物種）之間的互動與競爭關係。這不僅是壁虎的故事，也是全球化時代下許多生物正在面臨的共同課題。</p>
+<figure>
+<figcaption>壁虎能飛簷走壁的秘密在於其腳趾上數以萬計的微觀剛毛結構，利用凡得瓦力吸附在物體表面</figcaption>
+</figure>
+<p>更重要的是，透過這次探索，我們得以一窺台灣壁虎家族的驚人多樣性——從遍佈全台的鉛山壁虎，到固守蘭嶼的菊池氏壁虎與雅美鱗趾虎。牠們共同構成了台灣豐富而獨特的爬行動物生態。這些飛簷走壁的小生命，不僅是生態系的一環，更是我們生活中的「益蟲好鄰居」。牠們以蚊子、蒼蠅、蟑螂等居家害蟲為食，默默地為我們維持著室內的生態平衡，是天然且無害的「除蟲大師」。</p>
+<p>希望在閱讀完本篇文章後，當您下次再與牆上的壁虎不期而遇時，心中湧現的不再是驚嚇或驅趕的念頭，而是一份理解與欣賞。或許您會停下腳步，試著從牠的尾巴和背紋辨認其身份；或許您會靜靜聆聽，期待在南台灣的夏夜裡，能聽到那聲熟悉的「嘖嘖」問候。讓我們以更多的了解取代未知的恐懼，感謝這些與我們共享家園的、沉默或鳴唱的益蟲鄰居。</p>
+</section>
+</div>
+<script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const ctx = document.getElementById('geckoIdChart').getContext('2d');
+            const geckoIdChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['疣尾蝎虎', '無疣蝎虎', '鉛山壁虎'],
+                    datasets: [{
+                        label: '響亮叫聲',
+                        data: [2, 0, 0], // 2: 有, 0: 無
+                        backgroundColor: 'rgba(255, 99, 132, 0.6)',
+                        borderColor: 'rgba(255, 99, 132, 1)',
+                        borderWidth: 1
+                    }, {
+                        label: '尾部疣鱗',
+                        data: [2, 0, 1], // 2: 明顯, 1: 有但不突出, 0: 無
+                        backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                        borderColor: 'rgba(54, 162, 235, 1)',
+                        borderWidth: 1
+                    }, {
+                        label: '背部W形斑塊',
+                        data: [0, 0, 2], // 2: 有, 0: 無
+                        backgroundColor: 'rgba(75, 192, 192, 0.6)',
+                        borderColor: 'rgba(75, 192, 192, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        title: {
+                            display: true,
+                            text: '台灣三種最常見居家壁虎特徵比較',
+                            font: {
+                                size: 18
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    let value = context.raw;
+                                    if (context.dataset.label === '響亮叫聲') {
+                                        label += (value === 2 ? '有' : '無');
+                                    } else if (context.dataset.label === '尾部疣鱗') {
+                                        if (value === 2) label += '明顯環狀疣鱗';
+                                        else if (value === 1) label += '有疣鱗但不突出';
+                                        else label += '無';
+                                    } else if (context.dataset.label === '背部W形斑塊') {
+                                        label += (value === 2 ? '有' : '無');
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            display: false,
+                            max: 2.2
+                        },
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
